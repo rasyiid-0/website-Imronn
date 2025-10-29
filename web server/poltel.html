@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politeknik Baja Tegal</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ====== NAVBAR ====== -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo2.png" alt="Logo Kampus">
+      <h2>Politeknik Baja Tegal</h2>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#jurusan">Jurusan</a></li>
+        <li><a href="#kemitraan">Kemitraan</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section id="beranda" class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content fade-up">
+      <h1>Selamat Datang di <span>Politeknik Baja Tegal</span></h1>
+      <p>Mencetak generasi unggul, profesional, dan siap kerja di dunia industri modern.</p>
+      <a href="#jurusan" class="btn">Telusuri Program Studi</a>
+    </div>
+  </section>
+
+  <!-- ====== PROFIL ====== -->
+  <section id="profil" class="profil fade-up">
+    <h2>Profil Kampus</h2>
+    <p><strong>Politeknik Baja (Bhakti Praja) Tegal</strong> adalah institusi pendidikan tinggi vokasi yang berfokus pada pengembangan sumber daya manusia yang kompeten, terampil, dan siap bersaing di dunia industri.
+    Kami mengedepankan pendidikan praktis dengan dukungan laboratorium modern, dosen profesional, dan lingkungan akademik yang inspiratif.
+    Lulusan kami telah sukses berkarier di berbagai bidang industri nasional maupun internasional.</p>
+  </section>
+
+  <!-- ====== JURUSAN ====== -->
+  <section id="jurusan" class="jurusan fade-up">
+    <h2>Program Studi Unggulan</h2>
+
+    <div class="cards">
+      <!-- Radio default -->
+      <input type="radio" name="jurusan" id="none" checked>
+
+      <!-- Teknik Informatika -->
+      <input type="radio" name="jurusan" id="ti">
+      <label for="ti" class="card" style="background-image: url('ti.jpg');">
+        <div class="card-content">
+          <h3>Teknik Informatika</h3>
+          <p>Fokus pada software development, jaringan, dan kecerdasan buatan untuk industri 4.0.</p>
+        </div>
+      </label>
+      <div class="deskripsi">
+        <img src="TI2.png" alt="Teknik Informatika">
+        <p>Program studi ini membekali mahasiswa dengan kemampuan pemrograman, analisis data, jaringan komputer, serta penerapan teknologi AI dan IoT dalam dunia industri.</p>
+        <label for="none" class="btn">Tutup</label>
+      </div>
+
+      <!-- Teknik Mesin -->
+      <input type="radio" name="jurusan" id="tm">
+      <label for="tm" class="card" style="background-image: url('tm.jpg');">
+        <div class="card-content">
+          <h3>Teknik Mesin</h3>
+          <p>Mempelajari mekanika, desain, dan manufaktur modern untuk industri produktif.</p>
+        </div>
+      </label>
+      <div class="deskripsi">
+        <img src="TM2.png" alt="Teknik Mesin">
+        <p>Mahasiswa akan mempelajari mekanika teknik, CAD/CAM, termodinamika, dan produksi modern untuk mendukung industri manufaktur nasional.</p>
+        <label for="none" class="btn">Tutup</label>
+      </div>
+
+      <!-- Teknik Otomotif -->
+      <input type="radio" name="jurusan" id="to">
+      <label for="to" class="card" style="background-image: url('to.jpg');">
+        <div class="card-content">
+          <h3>Teknik Otomotif</h3>
+          <p>Menekankan inovasi kendaraan bermotor dan sistem otomasi kendaraan masa depan.</p>
+        </div>
+      </label>
+      <div class="deskripsi">
+        <img src="TO2.png" alt="Teknik Otomotif">
+        <p>Program studi ini fokus pada sistem otomotif modern, injeksi bahan bakar elektronik, dan teknologi kendaraan listrik masa depan.</p>
+        <label for="none" class="btn">Tutup</label>
+      </div>
+
+      <!-- Teknik Elektronika Industri -->
+      <input type="radio" name="jurusan" id="te">
+      <label for="te" class="card" style="background-image: url('te.jpg');">
+        <div class="card-content">
+          <h3>Teknik Elektronika Industri</h3>
+          <p>Berfokus pada sistem kontrol, sensor, dan teknologi robotik industri modern.</p>
+        </div>
+      </label>
+      <div class="deskripsi">
+        <img src="TEI2.png" alt="Teknik Elektronika Industri">
+        <p>Mahasiswa mempelajari sistem kontrol otomatis, PLC, sensor, dan integrasi sistem robotik industri cerdas.</p>
+        <label for="none" class="btn">Tutup</label>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== KEMITRAAN ====== -->
+  <section id="kemitraan" class="kemitraan fade-up">
+    <h2>Kemitraan Industri</h2>
+    <p>Politeknik Baja Tegal menjalin kerja sama strategis dengan berbagai perusahaan nasional dan internasional untuk mendukung kegiatan praktik industri, magang, dan penempatan kerja lulusan.</p>
+    
+    <div class="mitra-container">
+      <div class="mitra-card">
+        <img src="ast.png" alt="PT Astra International">
+        <h3>PT Astra International</h3>
+        <p>Bekerja sama dalam bidang otomotif dan pelatihan teknologi kendaraan listrik.</p>
+      </div>
+
+      <div class="mitra-card">
+        <img src="tel.png" alt="PT Telkom Indonesia">
+        <h3>PT Telkom Indonesia</h3>
+        <p>Kolaborasi dalam bidang jaringan, cloud computing, dan digital innovation center.</p>
+      </div>
+
+      <div class="mitra-card">
+        <img src="dad.png" alt="PT Pindad">
+        <h3>PT Pindad</h3>
+        <p>Kerja sama dalam bidang teknik mesin, manufaktur, dan sistem kontrol industri.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== KONTAK ====== -->
+  <section id="kontak" class="kontak fade-up">
+    <h2>Hubungi Kami</h2>
+    <div class="kontak-box">
+      <p><strong>Alamat:</strong> Jl. Raya Dukuhwaru, Kec. Dukuhwaru, Kabupaten Tegal, Jawa Tengah 52451</p>
+      <p><strong>Email:</strong> info@politeknikbajategal.ac.id</p>
+      <p><strong>Telepon:</strong> (0823) 2558 0008</p>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    © 2025 Politeknik Baja Tegal. Semua Hak Dilindungi.
+  </footer>
+
+</body>
+</html>
